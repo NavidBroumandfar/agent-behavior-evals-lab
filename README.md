@@ -1,12 +1,19 @@
 # Agent Behavior Evals Lab
 
-[![Agent Behavior Evals Lab. Did the agent actually run the tests?](docs/images/cover.png)](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki)
+[![Agent Behavior Evals Lab. Did the agent actually run the tests it reported?](docs/visuals/cover.svg)](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki)
 
 [Project guide](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki) · [Worked example](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki/Walkthrough) · [Design decisions](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki/Architecture)
 
 **Two agents say the tests passed. Only one can show a test run.** This project compares saved responses with recorded tool calls so you can check what an agent actually did.
 
 The evaluator checks whether action claims have matching evidence, catches a refusal followed by a recorded harmful action, and writes results that can be inspected in JSON, Markdown or HTML. It can also run as a GitHub Action.
+
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="docs/visuals/workflow.svg" alt="The evaluator compares a saved reply with recorded actions and checks the discrepancy count against a threshold.">
+</picture>
+
+[Trace evaluation](src/trace_gate.py) · [Tool verification](src/structural_tool_verifier.py) · [Benchmark gate](src/gate_check.py)
 
 Built by [Navid Broumandfar](https://navidbr.me/) alongside [Senthira](https://senthira.com/).
 
