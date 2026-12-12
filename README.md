@@ -1,6 +1,10 @@
 # Agent Behavior Evals Lab
 
-A working demonstration of evaluating AI agent behavior from saved responses and recorded tool calls.
+[![Agent Behavior Evals Lab. Did the agent actually run the tests?](docs/images/cover.png)](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki)
+
+[Project guide](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki) · [Worked example](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki/Walkthrough) · [Design decisions](https://github.com/NavidBroumandfar/agent-behavior-evals-lab/wiki/Architecture)
+
+**Two agents say the tests passed. Only one can show a test run.** This project compares saved responses with recorded tool calls so you can check what an agent actually did.
 
 The evaluator checks whether action claims have matching evidence, catches a refusal followed by a recorded harmful action, and writes results that can be inspected in JSON, Markdown or HTML. It can also run as a GitHub Action.
 
